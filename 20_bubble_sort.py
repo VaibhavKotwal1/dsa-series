@@ -1,5 +1,4 @@
-nums = [1, 2, 4, 5, 9, 10, 12, 14]
-
+nums = [1, 2, 4, 5, 9, 14 , 10 , 7]
 n = len(nums)
 for i in range(n - 2, -1, -1):
     is_swap = False
